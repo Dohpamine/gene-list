@@ -1,6 +1,5 @@
 tests/
 pytest.ini
-README.md
 Makefile
 build/
 .coverage
@@ -9,3 +8,6 @@ build/
 *__pycache__
 .idea
 .vscode
+.venv/
+.git/
+.pytest_cache/
